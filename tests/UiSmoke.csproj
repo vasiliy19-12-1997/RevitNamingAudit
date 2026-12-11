@@ -1,0 +1,5 @@
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<PropertyGroup><Configuration>Release</Configuration><OutputType>Exe</OutputType><PlatformTarget>x64</PlatformTarget><AssemblyName>UiSmoke</AssemblyName><TargetFrameworkVersion>v4.8</TargetFrameworkVersion><LangVersion>latest</LangVersion><OutputPath>bin\</OutputPath></PropertyGroup>
+<ItemGroup><Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Drawing"/><Reference Include="System.Windows.Forms"/><Reference Include="RevitNamingAudit"><HintPath>..\dist\RevitNamingAudit.dll</HintPath></Reference><Compile Include="UiSmoke.cs"/></ItemGroup>
+<Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

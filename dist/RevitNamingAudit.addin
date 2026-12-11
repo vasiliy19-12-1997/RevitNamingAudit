@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>Revit Naming Audit</Name>
+    <Assembly>D:\Vasilii\Job\Development\RevitPlugins\RevitNamingAudit\dist\RevitNamingAudit.dll</Assembly>
+    <AddInId>341CC586-41D1-43BC-B921-4D0C6B754A11</AddInId>
+    <FullClassName>A101.RevitNamingAudit.CheckSchedules</FullClassName>
+    <Text>Проверить имена типов и материалов</Text>
+    <VendorId>A101</VendorId>
+    <VendorDescription>Schedule naming checks based on supplied project rules</VendorDescription>
+  </AddIn>
+</RevitAddIns>

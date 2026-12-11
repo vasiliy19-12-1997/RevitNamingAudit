@@ -1,0 +1,7 @@
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<PropertyGroup><Configuration>Release</Configuration><OutputType>Exe</OutputType><AssemblyName>RulesTests</AssemblyName><TargetFrameworkVersion>v4.8</TargetFrameworkVersion><LangVersion>latest</LangVersion><OutputPath>bin\</OutputPath></PropertyGroup>
+<ItemGroup><Reference Include="System"/><Reference Include="System.Core"/><Compile Include="..\src\Rules.cs"/><Compile Include="Program.cs"/></ItemGroup>
+<ItemGroup><Reference Include="System.Xml"/><Reference Include="System.Xml.Linq"/><Reference Include="System.IO.Compression"/><Compile Include="..\src\WorkClassifier.cs"/><EmbeddedResource Include="..\data\Классификатор видов работ от 13.05.2026.xlsx"><LogicalName>RevitNamingAudit.Classifier.xlsx</LogicalName></EmbeddedResource></ItemGroup>
+<ItemGroup><Compile Include="..\src\NavigationRequest.cs"/></ItemGroup>
+<Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
